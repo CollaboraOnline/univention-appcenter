@@ -61,7 +61,7 @@ LongDescription = <p>
 	WOPI (Web Application Open Platform Interface) protocol for communication with your web application (authentication and file transfer)
 	</li>
 	</ul>
-DockerImage = collabora/code:26.04.6.2.1
+DockerImage = docker.software-univention.de/collabora:26.04.6.2
 License = freemium
 LogoDetailPage = logo_detail_page.svg
 PortsExclusive = 9980
